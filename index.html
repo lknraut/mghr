@@ -1,4 +1,4 @@
- <!DOCTYPE html> 
+<!DOCTYPE html> 
 <html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>POS - Maa Gayatri Hotel And Restaurant</title>
@@ -7,7 +7,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="MGHR POS">
-<link rel="manifest" href="/mghr/manifest.json">
+<!--
+ <link rel="manifest" href="/mghr/manifest.json">
   <style>
   @font-face {
     font-family: 'POS Sans';
@@ -646,7 +647,7 @@
   </head>
   <body>
 
-  <!-- HEADER -->
+  <!-- HEADER --><!--
   <header>
     <div class="header-left">
       <div class="header-logo">MGHR Online</div>
@@ -665,10 +666,10 @@
   </header>
 
 
-  <!-- MAIN -->
+  <!-- MAIN --><!--
   <div class="main">
 
-    <!-- SIDEBAR -->
+    <!-- SIDEBAR --><!--
     <div class="sidebar">
       <div class="sidebar-section-label">🚗 पार्सल </div>
       <button class="table-btn takeaway-btn" onclick="openOrder(&#39;takeaway&#39;)" id="btn-takeaway">
@@ -806,7 +807,7 @@
     </div>
 
 
-<!-- WORKSPACE -->
+<!-- WORKSPACE --><!--
   <div class="workspace" id="workspace">
     <div class="minimised-strip" id="miniStrip"></div>
     <div class="workspace-empty" id="emptyState">
@@ -816,7 +817,7 @@
     <div class="order-windows" id="orderWindows"></div>
   </div>
 
-    <!-- LOG PANEL -->
+    <!-- LOG PANEL --><!--
     <div class="log-panel" id="logPanel">
       <div class="log-header">
         <h3>📋 Sales Log</h3>
@@ -833,10 +834,10 @@
     </div>
   </div>
 
-  <!-- HIDDEN PRINT IFRAME — no popup blocker issues -->
+  <!-- HIDDEN PRINT IFRAME — no popup blocker issues --><!--
   <iframe id="printFrame" style="position:fixed;top:-9999px;left:-9999px;width:1px;height:1px;border:none;" title="print" src="about:blank"></iframe>
 
-  <!-- PRINT OVERLAY -->
+  <!-- PRINT OVERLAY --><!--
   <div class="print-overlay" id="printOverlay">
     <div>
       <div class="receipt-wrapper" id="receiptContent"></div>
@@ -1573,7 +1574,7 @@ function renderOrderWindow(tableId) {
     </div>
     <div class="window-body">
 
-      <!-- LEFT: MENU PANEL -->
+      <!-- LEFT: MENU PANEL --><!--
       <div class="menu-panel">
         <div style="padding:10px 12px;border-bottom:1px solid var(--border2);flex-shrink:0;">
           <input class="menu-search" type="text" placeholder="Search menu..."
@@ -1605,7 +1606,7 @@ function renderOrderWindow(tableId) {
         </div>
       </div>
 
-      <!-- RIGHT: ORDER PANEL -->
+      <!-- RIGHT: ORDER PANEL --><!--
       <div class="order-panel">
         <div class="order-panel-inner">
           <div class="order-items-list" id="items-${tableId}">
@@ -2427,7 +2428,7 @@ if ('serviceWorker' in navigator) {
   }
   </script>
 
-<!-- ── WAITER ORDER RECEIVER ── -->
+<!-- ── WAITER ORDER RECEIVER ── --><!--
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mqtt/5.0.5/mqtt.min.js"></script>
 <script>
 (function() {
@@ -2507,4 +2508,6 @@ if ('serviceWorker' in navigator) {
   });
 })();
 </script>
-</body></html>
+</body>
+--->
+</html>
